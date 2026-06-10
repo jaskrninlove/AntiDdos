@@ -1,15 +1,6 @@
-# Guardian Bot — Python Dependencies
-# Works on Python 3.10, 3.11, 3.12 (recommended: 3.11)
-# NOTE: Python 3.14 is too new for most Telegram libs — use 3.11 ideally
-
-# Use pyrofork — actively maintained Pyrogram fork, supports Python 3.10-3.12
 pyrofork==2.3.40
 TgCrypto==1.2.5
-
-# Async MongoDB driver
 motor==3.6.0
-pymongo==4.10.1
-
-# Environment variables
+pymongo>=4.9,<4.10
 python-dotenv==1.0.1
 kurigram
